@@ -13,7 +13,8 @@ const io = socketIo(server, {
   cors: {
     origin: [
       'http://localhost:3000', 
-      'http://10.240.88.60:3000'
+      'http://10.240.88.60:3000',
+      "https://confera-frontend.vercel.app"  
     ],
     methods: ['GET', 'POST']
   }
